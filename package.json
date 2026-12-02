@@ -1,0 +1,12 @@
+{
+  "name": "huayu-daily",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "來！學華語 全61課に沿った、日本語話者のための台湾華語4技能練習",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check app.js && node --check engine.js && node --check media.js && npm test"
+  }
+}
