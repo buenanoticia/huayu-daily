@@ -8,7 +8,9 @@
 
 専用の公開リポジトリ: [buenanoticia/huayu-daily](https://github.com/buenanoticia/huayu-daily)
 
-**GitHub Pagesは公開設定・配信確認待ちです。** 公開処理が完了し、実際の配信を確認してから公開URLを記載します。配置と確認の手順は[DEPLOYMENT.md](DEPLOYMENT.md)を参照してください。
+**公開サイト: [華語日和を開く](https://buenanoticia.github.io/huayu-daily/)**
+
+2026年12月3日、GitHub Pagesの公開処理の成功と、実際のサイトでトップ画面・全6冊のコース一覧・読解問題の表示と判定を確認しました。`main`ブランチの`/(root)`から配信します。配置と更新の手順は[DEPLOYMENT.md](DEPLOYMENT.md)を参照してください。
 
 ## 収録内容と教材との関係
 

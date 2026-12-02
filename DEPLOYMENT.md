@@ -5,9 +5,10 @@
 - リポジトリ: [buenanoticia/huayu-daily](https://github.com/buenanoticia/huayu-daily)（public）
 - 公開元ブランチ: `main`
 - 公開元フォルダ: `/(root)`
-- 公開状態: **公開設定・配信確認待ち**
+- 公開状態: **公開済み・配信確認済み（2026年12月3日）**
+- 公開URL: <https://buenanoticia.github.io/huayu-daily/>
 
-このリポジトリのルートにある`index.html`から起動する静的Webアプリです。公開状態は、GitHub Pagesの設定と実際の配信を確認した後に更新します。まだ確認していない公開URLは記載していません。
+このリポジトリのルートにある`index.html`から起動する静的Webアプリです。初回の[Pages公開処理](https://github.com/buenanoticia/huayu-daily/actions/runs/46989927340)が成功し、HTTPSの公開サイトでトップ画面・全6冊のコース一覧・読解問題の表示と判定を確認しました。公開サイト由来のブラウザエラーは確認されませんでした。
 
 ## GitHub Pagesの設定
 
